@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 2,
+  "id": "gk.official-patch",
+  "name": "GK-Agent-官方补丁包",
+  "version": "1.0.0",
+  "minAgentVersion": "5.87.0",
+  "description": "官方小补丁通道（适配 Agent 5.87）。说明：已排除会话只显示排除项并支持折叠；真人模式多会话上下文减负；更新改为 Chromium 多线程下载、通知进度、先保存再安装。本批宿主修复需配套测试包/后续正式版；本插件作为 5.87 后续可热补项的在线通道，并展示补丁说明与历史。",
+  "permissions": ["code", "app", "ui", "storage"],
+  "contributions": {
+    "lifecycle": {"start": "code/start.js"},
+    "views": [{"id": "patch-notes", "title": "官方补丁说明", "entry": "web/index.html", "target": "agent"}]
+  }
+}
